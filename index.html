@@ -1,12 +1,33 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Website</title>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Hello 👋 I'm Udarapoorni</h1>
-    <p>This is my hosted website 🚀</p>
+    <header>
+        <h1>Hello 👋 I'm Udarapoorni</h1>
+        <p>Web Developer | Student | Tech Lover</p>
+    </header>
 
+    <section>
+        <h2>About Me</h2>
+        <p>I am learning Web Application Development and building my own projects.</p>
+        <button onclick="showMessage()">Click Me</button>
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+        <form action="contact.php" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>

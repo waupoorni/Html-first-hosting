@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(to right, #007bff, #00c6ff);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+header button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #007bff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#projects {
+    background: #f4f4f4;
+}
+
+.project-card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+button:hover {
+    opacity: 0.8;
+}
