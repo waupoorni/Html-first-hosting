@@ -1,9 +1,15 @@
 function showMessage() {
-    alert("Thank you for visiting my website 🚀");
+    alert("Thank you for visiting my portfolio 🚀");
 }
 
-function scrollToSection() {
-    document.getElementById("projects").scrollIntoView({
-        behavior: "smooth"
-    });
-}
+const toggle = document.getElementById("darkModeToggle");
+
+toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        toggle.textContent = "☀️";
+    } else {
+        toggle.textContent = "🌙";
+    }
+});
